@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "semgrep",
+          "version": "1.50.0",
+          "rules": [
+            {
+              "id": "python.lang.security.dangerous-os-exec",
+              "name": "Dangerous OS Exec",
+              "properties": { "tags": ["security", "CWE-78"], "security-severity": "8.5" }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "python.lang.security.dangerous-os-exec",
+          "level": "error",
+          "message": { "text": "Found os.system call with user input." },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": { "uri": "app/util.py" },
+                "region": { "startLine": 42, "snippet": { "text": "os.system(cmd)" } }
+              }
+            }
+          ],
+          "properties": { "security-severity": "8.5" }
+        },
+        {
+          "ruleId": "generic.note",
+          "level": "note",
+          "message": { "text": "Informational note." },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": { "uri": "app/util.py" },
+                "region": { "startLine": 7 }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

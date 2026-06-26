@@ -1,0 +1,30 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "myimage:latest",
+  "Results": [
+    {
+      "Target": "myimage (debian 12)",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2023-1234",
+          "PkgName": "openssl",
+          "InstalledVersion": "3.0.1",
+          "FixedVersion": "3.0.2",
+          "Severity": "HIGH",
+          "Title": "OpenSSL flaw",
+          "Description": "A flaw in OpenSSL.",
+          "CweIDs": ["CWE-200"]
+        }
+      ],
+      "Secrets": [
+        {
+          "RuleID": "aws-access-key",
+          "Title": "AWS Access Key",
+          "Severity": "CRITICAL",
+          "StartLine": 5,
+          "Category": "AWS"
+        }
+      ]
+    }
+  ]
+}

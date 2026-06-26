@@ -1,0 +1,10 @@
+[
+  {
+    "RuleID": "generic-api-key",
+    "Description": "Generic API Key detected",
+    "File": "config/settings.py",
+    "StartLine": 12,
+    "Secret": "AKIAIOSFODNN7EXAMPLE",
+    "Match": "api_key = AKIAIOSFODNN7EXAMPLE"
+  }
+]

@@ -1,0 +1,2 @@
+{"url":"https://acme.com","host":"acme.com","status_code":200,"webserver":"nginx","tech":["nginx","PHP"],"title":"Acme Home"}
+{"url":"https://api.acme.com","host":"api.acme.com","status_code":403,"webserver":"cloudflare"}
