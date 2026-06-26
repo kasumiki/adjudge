@@ -1,0 +1,10 @@
+services:
+  adjudge:
+    build: .
+    container_name: adjudge
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    # Defaults to `adjudge doctor`. Override to run the pipeline (v1.0+), e.g.:
+    # command: ["triage", "/app/nuclei.jsonl", "-o", "/app/report.md"]
